@@ -1,5 +1,12 @@
 # ThemeSwitcherHelper
 
+[![Release](https://img.shields.io/github/v/release/franck-paul/ThemeSwitcherHelper)](https://github.com/franck-paul/ThemeSwitcherHelper/releases)
+[![Date](https://img.shields.io/github/release-date/franck-paul/ThemeSwitcherHelper)](https://github.com/franck-paul/ThemeSwitcherHelper/releases)
+[![Issues](https://img.shields.io/github/issues/franck-paul/ThemeSwitcherHelper)](https://github.com/franck-paul/ThemeSwitcherHelper/issues)
+[![License](https://img.shields.io/github/license/franck-paul/ThemeSwitcherHelper)](https://github.com/franck-paul/ThemeSwitcherHelper/blob/main/LICENSE)
+
+## Présentation
+
 Ce plugin pour Dotclear 2 propose un widget permettant de sélectionner le mode d'apparence (automatique, clair, foncé) ; il enregistre le choix de l'utilisateur dans la mémoire locale et attribue également une classe spécifique à l'élément HTML (`light` ou `dark`) si nécessaire. Notez que ces classes sont supprimées lorsque le mode automatique est sélectionné.
 
 Le thème doit inclure ceci dans sa feuille de style :
