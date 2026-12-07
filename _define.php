@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Color scheme switcher',
         'Color scheme switcher widget, css and js',
         'Franck Paul',
-        '3.0',
+        '3.1',
         [
-            'date'        => '2026-11-08T10:25:42+0100',
+            'date'        => '2026-12-07T13:05:41+0100',
             'requires'    => [['core', '2.40']],
             'type'        => 'plugin',
             'permissions' => 'My',
