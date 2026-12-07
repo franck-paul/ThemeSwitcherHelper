@@ -34,6 +34,11 @@ class Frontend
         }
 
         App::behavior()->addBehaviors([
+            'publicHeadContent' => function (): string {
+                echo My::jsLoad('head.js');
+
+                return '';
+            },
             'initWidgets' => Widgets::initWidgets(...),
         ]);
 

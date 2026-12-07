@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1 — 2026-12-07
+
+- Add a little script loaded in HTML head in order to apply current choice (if not auto) as soon as possible
+- Fix matchMedia queries, parenthesis were missing
+
 ## 3.0 — 2026-11-08
 
 - DC 2.40+
