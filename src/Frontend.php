@@ -22,6 +22,8 @@ class Frontend
 {
     use TraitProcess;
 
+    private static bool $preload = false;
+
     public static function init(): bool
     {
         return self::status(My::checkContext(My::FRONTEND));
@@ -34,8 +36,22 @@ class Frontend
         }
 
         App::behavior()->addBehaviors([
+            // HEAD preload (before styles and other dotclear dependant scripts) - Dotclear 2.41+
+            'publicHeadPreload' => function (): string {
+                if (self::$preload === false) {
+                    echo My::jsLoad('head.js');
+                    self::$preload = true;
+                }
+
+                return '';
+            },
+
+            // HEAD content (after styles and other dotclear dependant scripts)
             'publicHeadContent' => function (): string {
-                echo My::jsLoad('head.js');
+                if (self::$preload === false) {
+                    echo My::jsLoad('head.js');
+                    self::$preload = true;
+                }
 
                 return '';
             },
