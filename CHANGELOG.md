@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2 — 2026-12-07
+
+- Cope with Dotclear 2.41+ publicHeadPreload behavior, used to load as soon as possible the head.js (before theme CSS)
+
 ## 3.1 — 2026-12-07
 
 - Add a little script loaded in HTML head in order to apply current choice (if not auto) as soon as possible
